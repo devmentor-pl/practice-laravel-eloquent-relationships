@@ -1,12 +1,20 @@
-> :white_check_mark: *Jeśli będziesz mieć problem z rozwiązaniem tego zadania, poproś o pomoc na odpowiednim kanale na Slacku, tj. `s6e05-laravel-digging-deeper-and-project` (dotyczy [mentee](https://devmentor.pl/mentoring-javascript/)) lub na ogólnodostępnej i bezpłatnej [społeczności na Discordzie](https://devmentor.pl/discord). Pamiętaj, aby treść Twojego wpisu spełniała [odpowiednie kryteria](https://devmentor.pl/jak-prosic-o-pomoc/).*
+> :white_check_mark: *Jeśli będziesz mieć problem z rozwiązaniem tego zadania, poproś o pomoc na odpowiednim kanale na Slacku, tj. `s6e06-laravel-eloquent-relationships` (dotyczy [mentee](https://devmentor.pl/mentoring-javascript/)) lub na ogólnodostępnej i bezpłatnej [społeczności na Discordzie](https://devmentor.pl/discord). Pamiętaj, aby treść Twojego wpisu spełniała [odpowiednie kryteria](https://devmentor.pl/jak-prosic-o-pomoc/).*
 
 &nbsp;
 
-# `#05` Laravel: Digging deeper and project (24-30)
+# `#05` Laravel: Eloquent Relationships (1-6)
 
-Spróbuj napisać kilka testów (niekoniecznie tylko jednostkowych) do swojego projektu. Możesz posiłkować się [darmowym kursem na YouTube](https://www.youtube.com/watch?v=BuDger5Ytbc&list=PLdXLsjL7A9k0esh2qNCtUMsGPLUWdLjHp&index=1). 
+W tym przypadku  utwórzymy relację polimorficzną n:m zgodnie z wytycznymi:
 
-W tym zadaniu chodzi jedynie o "przełamanie lodów", nie spędzaj na tym zbyt dużej ilości czasu.
+Etykiety/Tagi (`Tag`) dla Faktur Sprzedażowych (`Invoice`) i Faktur Zakupowych/Wydatków (`Expense`). W systemie mamy przychody (`Invoices`) i koszty (`Expenses`). Chcemy tagować oba typy dokumentów tymi samymi znacznikami, np.: "Projekt UE", "Pilne", "Do wyjaśnienia", "Q1-2024". Tag "Projekt UE" może być przypisany do wielu faktur.
+
+Struktura bazy danych:
+
+- Tabela `invoices` (Przychody): id, number (...)
+- Tabela `expenses` (Koszty): id, merchant_name, amount
+- Tabela `tags`: id, name (np. "Marketing", "Biuro")
+- Tabela pośrednia `taggables`: tag_id, taggable_id, taggable_type
+
 
 &nbsp;
 > :no_entry: *Jeśli nie posiadasz materiałów do tego zadania tj. **Wideo**, znajdziesz je na stronie [laracasts.com](https://laracasts.com/referral/bogolubow)*
