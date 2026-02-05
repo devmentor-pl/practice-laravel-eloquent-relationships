@@ -2,9 +2,9 @@
 
 &nbsp;
 
-# Laravel: Digging deeper and project (24-30)
+# Laravel: Eloquent Relationships (1-6)
 
-Prezentowane zadania są przygotowane na podstawie rozdziału "[Digging Deeper and Final Project (24-30)](https://laracasts.com/series/30-days-to-learn-laravel-11/episodes/24)" dla kursu "[30 days to learn Laravel](https://laracasts.com/series/30-days-to-learn-laravel-11)". Użyj [linku polecającego](https://laracasts.com/referral/bogolubow), aby się zarejestrować i docenić moją pracę.
+Prezentowane zadania są przygotowane na podstawie rozdziału "[Eloquent Relationships (1-6)](https://laracasts.com/series/eloquent-relationships/episodes/1)" dla kursu "[Eloquent Relationships](https://laracasts.com/series/eloquent-relationships)". Użyj [linku polecającego](https://laracasts.com/referral/bogolubow), aby się zarejestrować i docenić moją pracę.
 
 
 &nbsp;
